@@ -3,17 +3,17 @@
   "sources": [
     {
       "branch": "main",
-      "commit_date": "2026-11-27T10:43:52Z",
+      "commit_date": "2026-11-27T15:34:13Z",
       "purpose": "Orchestratore riutilizzabile",
       "repository": "riccardopinato/App-Factory-Agent-Core",
-      "sha": "7e36dbadf8177aab71e9c5d25e95a4e61fe0cc62"
+      "sha": "7e9aba73c0b4dbbac325cb64b808bf957d9103d9"
     },
     {
       "branch": "main",
-      "commit_date": "2026-11-27T14:23:40Z",
+      "commit_date": "2026-11-27T15:33:36Z",
       "purpose": "Policy generale",
       "repository": "riccardopinato/App-Factory-Core",
-      "sha": "a68d5ab2a45c30b1f46a91eb79f32685b81df73b"
+      "sha": "072f8101fcd2974ecc4c6d3c610c231ad56240e0"
     },
     {
       "branch": "main",
