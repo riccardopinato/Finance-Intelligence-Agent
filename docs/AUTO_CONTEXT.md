@@ -4,9 +4,9 @@
 
 | Repository | Utilizzo | Branch | SHA | Data commit (UTC) |
 |---|---|---|---|---|
-| [riccardopinato/App-Factory-Agent-Core](https://github.com/riccardopinato/App-Factory-Agent-Core) | Orchestratore riutilizzabile | `main` | [`7e9aba73c0b4`](https://github.com/riccardopinato/App-Factory-Agent-Core/commit/7e9aba73c0b4dbbac325cb64b808bf957d9103d9) | 2026-11-27T15:34:13Z |
+| [riccardopinato/App-Factory-Agent-Core](https://github.com/riccardopinato/App-Factory-Agent-Core) | Orchestratore riutilizzabile | `main` | [`714818d916c0`](https://github.com/riccardopinato/App-Factory-Agent-Core/commit/714818d916c0214caf74ca52f387dc31fbb66ca6) | 2026-12-22T11:14:00Z |
 | [riccardopinato/App-Factory-Core](https://github.com/riccardopinato/App-Factory-Core) | Policy generale | `main` | [`d6b081c3ba37`](https://github.com/riccardopinato/App-Factory-Core/commit/d6b081c3ba374a580bd25248e6e9efe72f5a318f) | 2026-12-15T09:39:43Z |
-| [riccardopinato/Idee-app-Archivi-riferimenti](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti) | Dossier finanziario e backlog | `main` | [`93fccb1f28bb`](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/93fccb1f28bb5c21d3589749406b04707ec598c0) | 2026-12-15T09:42:03Z |
+| [riccardopinato/Idee-app-Archivi-riferimenti](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti) | Dossier finanziario e backlog | `main` | [`d60c2e37b051`](https://github.com/riccardopinato/Idee-app-Archivi-riferimenti/commit/d60c2e37b051bbb0846f0e438d937ff99a850de1) | 2026-12-22T11:14:59Z |
 
 I cambiamenti indicano nuovi commit, non modifiche automaticamente approvate o importate nei moduli.
 

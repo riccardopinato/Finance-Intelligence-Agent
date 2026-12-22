@@ -3,10 +3,10 @@
   "sources": [
     {
       "branch": "main",
-      "commit_date": "2026-11-27T15:34:13Z",
+      "commit_date": "2026-12-22T11:14:00Z",
       "purpose": "Orchestratore riutilizzabile",
       "repository": "riccardopinato/App-Factory-Agent-Core",
-      "sha": "7e9aba73c0b4dbbac325cb64b808bf957d9103d9"
+      "sha": "714818d916c0214caf74ca52f387dc31fbb66ca6"
     },
     {
       "branch": "main",
@@ -17,10 +17,10 @@
     },
     {
       "branch": "main",
-      "commit_date": "2026-12-15T09:42:03Z",
+      "commit_date": "2026-12-22T11:14:59Z",
       "purpose": "Dossier finanziario e backlog",
       "repository": "riccardopinato/Idee-app-Archivi-riferimenti",
-      "sha": "93fccb1f28bb5c21d3589749406b04707ec598c0"
+      "sha": "d60c2e37b051bbb0846f0e438d937ff99a850de1"
     }
   ]
 }
